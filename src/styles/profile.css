@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+.profile-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+    background:#f4f7fc;
+}
+
+.profile-card{
+    width:100%;
+    max-width:600px;
+    background:#fff;
+    border-radius:15px;
+    padding:40px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.profile-card h3{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1e293b;
+    font-size:28px;
+}
+
+.profile-image{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.profile-image img{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #2563eb;
+    margin-bottom:15px;
+}
+
+.profile-image input{
+    width:100%;
+}
+
+.success{
+    background:#dcfce7;
+    color:#166534;
+    padding:12px;
+    border-radius:8px;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.profile-form{
+    display:flex;
+    flex-direction:column;
+}
+
+.profile-form label{
+    margin-bottom:8px;
+    color:#374151;
+    font-weight:bold;
+}
+
+.profile-form input{
+    width:100%;
+    padding:14px;
+    margin-bottom:20px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+}
+
+.profile-form input:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 8px rgba(37,99,235,.25);
+}
+
+.profile-form input:disabled{
+    background:#f3f4f6;
+    cursor:not-allowed;
+}
+
+.profile-form button{
+    padding:14px;
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.profile-form button:hover{
+    background:#1d4ed8;
+}
+
+@media(max-width:768px){
+
+.profile-card{
+    padding:25px;
+}
+
+.profile-card h3{
+    font-size:24px;
+}
+
+.profile-image img{
+    width:110px;
+    height:110px;
+}
+
+}
